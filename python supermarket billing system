@@ -1,0 +1,22 @@
+#SUPERMARKET BILLING SYSTEM
+while True:
+    name=input("Enter the Name: ")
+    total=0
+
+    while True:
+        print("Entr the Amount and Quantity:")
+        amount=int(input("Entr the Amount: "))
+        quantity=int(input("Enter the Quantity: "))
+        total+=amount*quantity
+        repeat=input("Do You want to add more items (Y/N)")
+        if repeat=="N" or repeat=="n":
+            break
+    print("-"*40)
+    print("Name: ",name)
+    print("Amount to be paid: ",total)
+    print("-"*40)
+    print("********Happy Shopping********")
+
+    repeat1=input("do you want to go to the next Customer")
+    if repeat1 == "n" or repeat1=="N":
+        break
